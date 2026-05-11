@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luminus Dev — Código que Encanta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- MAGICAL CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- PARTICLE CANVAS -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#" class="nav-logo">
+          <div class="nav-logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+              <path d="M12 2L9 9H2L7.5 13.5L5.5 21L12 16.5L18.5 21L16.5 13.5L22 9H15L12 2Z" fill="url(#logoGrad)" stroke="none"/>
+              <defs>
+                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#f0c040"/>
+                  <stop offset="100%" style="stop-color:#e07020"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          Luminus<span>Dev</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#services">Serviços</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#process">Processo</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="#contact" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Invocar Projeto
+          </a>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="close-menu" onclick="toggleMenu()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="mobile-runes">✦ ✧ ✦</div>
+    <a href="#hero" onclick="toggleMenu()">Home</a>
+    <a href="#services" onclick="toggleMenu()">Serviços</a>
+    <a href="#portfolio" onclick="toggleMenu()">Portfólio</a>
+    <a href="#about" onclick="toggleMenu()">Sobre</a>
+    <a href="#process" onclick="toggleMenu()">Processo</a>
+    <a href="#faq" onclick="toggleMenu()">FAQ</a>
+    <a href="#contact" class="btn btn-primary" onclick="toggleMenu()">Invocar Projeto</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-label reveal">
+            <span class="spell-tag">
+              <span class="spell-rune">⚡</span>
+              Código com Magia — Resultados Reais
+            </span>
+          </div>
+          <h1 class="hero-title reveal reveal-delay-1">
+            Desenvolvemos o<br>feitiço digital do<br>seu <em>negócio</em>
+          </h1>
+          <p class="hero-desc reveal reveal-delay-2">
+            Como um grimório encantado, cada linha de código que escrevemos carrega propósito, precisão e poder — transformando ideias em produtos digitais que impressionam.
+          </p>
+          <div class="hero-actions reveal reveal-delay-3">
+            <a href="#portfolio" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="15" height="15"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              Ver Grimório
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Fale Conosco
+            </a>
+          </div>
+          <div class="hero-stats reveal reveal-delay-4">
+            <div class="stat">
+              <div class="stat-num">4<span>+</span></div>
+              <div class="stat-label">Projetos Encantados</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <div class="stat-num">100<span>%</span></div>
+              <div class="stat-label">Mobile-First</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <div class="stat-num">∞</div>
+              <div class="stat-label">Linhas de Paixão</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Magical terminal / wand visual -->
+        <div class="hero-visual reveal reveal-delay-2">
+          <div class="spell-book">
+            <div class="book-header">
+              <div class="book-dots">
+                <div class="dot dot-r"></div>
+                <div class="dot dot-y"></div>
+                <div class="dot dot-g"></div>
+              </div>
+              <span class="book-title">luminus_dev.spell</span>
+              <div class="book-rune">✦</div>
+            </div>
+            <div class="book-content">
+              <div class="code-line"><span class="c-purple">const</span> <span class="c-gold">magic</span> <span class="c-white">=</span> <span class="c-amber">new</span> <span class="c-teal">LuminusDev</span><span class="c-white">()</span></div>
+              <div class="code-line"></div>
+              <div class="code-line"><span class="c-gray">// Invocação do projeto</span></div>
+              <div class="code-line"><span class="c-gold">magic</span><span class="c-white">.</span><span class="c-teal">invocar</span><span class="c-white">({</span></div>
+              <div class="code-line c-indent"><span class="c-amber">design</span><span class="c-white">:</span> <span class="c-green">'✨ Encantador'</span><span class="c-white">,</span></div>
+              <div class="code-line c-indent"><span class="c-amber">código</span><span class="c-white">:</span> <span class="c-green">'⚡ Veloz'</span><span class="c-white">,</span></div>
+              <div class="code-line c-indent"><span class="c-amber">resultado</span><span class="c-white">:</span> <span class="c-green">'🔮 Real'</span></div>
+              <div class="code-line"><span class="c-white">})</span></div>
+              <div class="code-line"></div>
+              <div class="code-line"><span class="c-gray">// Feitiço lançado com sucesso</span></div>
+              <div class="code-line"><span class="c-purple">await</span> <span class="c-gold">magic</span><span class="c-white">.</span><span class="c-teal">deploy</span><span class="c-white">()</span></div>
+              <div class="code-line"><span class="c-gray">// → </span><span class="c-green">Projeto entregue! 🚀</span></div>
+              <div class="code-cursor">|</div>
+            </div>
+          </div>
+          <!-- Floating runes around the book -->
+          <div class="floating-rune rune-1">⚡</div>
+          <div class="floating-rune rune-2">✦</div>
+          <div class="floating-rune rune-3">🔮</div>
+          <div class="floating-rune rune-4">⭐</div>
+          <div class="floating-rune rune-5">✧</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-wand"></div>
+      <span>Role para explorar</span>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="magic-divider"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="spell-tag">
+          <span class="spell-rune">⚡</span>
+          Nossas Habilidades Mágicas
+        </span>
+        <h2 class="section-title">Feitiços que dominamos</h2>
+        <p class="section-sub">Cada disciplina é um ramo da magia digital — aprendida com dedicação, executada com excelência.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal" data-spell="Expecto Web">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M2 3h20v14H2zM8 21h8M12 17v4"/></svg>
+          </div>
+          <div class="service-rune">⚡</div>
+          <h3>Landing Pages</h3>
+          <p>Páginas encantadas que capturam visitantes e os transformam em clientes. Design que hipnotiza, conversão que surpreende.</p>
+          <div class="service-tags">
+            <span>HTML/CSS</span><span>JavaScript</span><span>SEO</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1" data-spell="Accio Sistema">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 8h10M7 11h7"/></svg>
+          </div>
+          <div class="service-rune">🔮</div>
+          <h3>Sistemas Web</h3>
+          <p>Sistemas robustos com backends poderosos. APIs que conectam mundos, dashboards que revelam o invisível.</p>
+          <div class="service-tags">
+            <span>Node.js</span><span>Python</span><span>APIs</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-2" data-spell="Lumos Solar">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </div>
+          <div class="service-rune">☀️</div>
+          <h3>Energia Solar</h3>
+          <p>Cálculos fotovoltaicos e simulações energéticas transformados em interfaces intuitivas. Tecnologia verde encantada.</p>
+          <div class="service-tags">
+            <span>Cálculos</span><span>Simulação</span><span>Dashboard</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-3" data-spell="Wingardium Mobile">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          </div>
+          <div class="service-rune">✦</div>
+          <h3>Design Responsivo</h3>
+          <p>Interfaces que se adaptam como um feitiço metamorfose — perfeitas em qualquer tela, de qualquer device.</p>
+          <div class="service-tags">
+            <span>Mobile-First</span><span>UX/UI</span><span>CSS</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1" data-spell="Alohomora API">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M8 9H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4"/><path d="M16 9h4a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4"/><path d="M8 12h8"/></svg>
+          </div>
+          <div class="service-rune">⭐</div>
+          <h3>Integrações & APIs</h3>
+          <p>Conectamos sistemas como pontes mágicas entre mundos. WhatsApp, CRM, Analytics — tudo encantado.</p>
+          <div class="service-tags">
+            <span>REST API</span><span>WhatsApp</span><span>Analytics</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-2" data-spell="Reparo Digital">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <div class="service-rune">✧</div>
+          <h3>Otimização & SEO</h3>
+          <p>Páginas que carregam como relâmpago e se destacam nos buscadores. Performance mágica e visibilidade encantada.</p>
+          <div class="service-tags">
+            <span>Performance</span><span>SEO</span><span>Core Web Vitals</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <div class="magic-divider"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="spell-tag">
+          <span class="spell-rune">🔮</span>
+          Grimório de Projetos
+        </span>
+        <h2 class="section-title">Feitiços já lançados</h2>
+        <p class="section-sub">Cada projeto é uma história de magia aplicada — explore o que já conjuramos.</p>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <!-- Project 1: Shadow Stories -->
+        <div class="portfolio-card reveal" data-href="https://shadowstories.vercel.app">
+          <div class="portfolio-preview">
+            <div class="portfolio-browser">
+              <div class="browser-bar">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-url">shadowstories.vercel.app</div>
+              </div>
+              <div class="portfolio-mockup shadow-mockup">
+                <div class="mockup-hero-dark">
+                  <div class="mockup-eyebrow">✦ Histórias que tocam a alma</div>
+                  <div class="mockup-title">Shadow<br><span>Stories</span></div>
+                  <div class="mockup-desc">Narrativas que vivem entre a luz e a sombra</div>
+                  <div class="mockup-btn">Explorar</div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-glow shadow-glow"></div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span>Storytelling</span>
+              <span>Design Editorial</span>
+              <span>Vercel</span>
+            </div>
+            <h3>Shadow Stories</h3>
+            <p>Plataforma de narrativas com design editorial sombrio e atmosférico. Cada tela foi esculpida para imergir o leitor numa experiência única.</p>
+            <a href="https://shadowstories.vercel.app" target="_blank" class="portfolio-link">
+              Visitar projeto
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2: Fotovoltaico -->
+        <div class="portfolio-card reveal reveal-delay-1" data-href="https://kessiacz.github.io/desenvolvimento-fotovoltaico">
+          <div class="portfolio-preview">
+            <div class="portfolio-browser">
+              <div class="browser-bar">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-url">kessiacz.github.io/fotovoltaico</div>
+              </div>
+              <div class="portfolio-mockup solar-mockup">
+                <div class="solar-panels">
+                  <div class="solar-panel"></div>
+                  <div class="solar-panel"></div>
+                  <div class="solar-panel"></div>
+                  <div class="solar-panel"></div>
+                </div>
+                <div class="solar-info">
+                  <div class="solar-label">⚡ Economia Gerada</div>
+                  <div class="solar-value">R$ 1.240<span>/mês</span></div>
+                  <div class="solar-bar"><div class="solar-bar-fill"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-glow solar-glow"></div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span>Energia Solar</span>
+              <span>Dashboard</span>
+              <span>GitHub Pages</span>
+            </div>
+            <h3>Sistema Fotovoltaico</h3>
+            <p>Calculadora e simulador de geração de energia solar. Interface que transforma dados técnicos complexos em informações claras e acessíveis.</p>
+            <a href="https://kessiacz.github.io/desenvolvimento-fotovoltaico" target="_blank" class="portfolio-link">
+              Visitar projeto
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3: IFPB Backend -->
+        <div class="portfolio-card reveal reveal-delay-2" data-href="https://kessiacz.github.io/ifpb-backend">
+          <div class="portfolio-preview">
+            <div class="portfolio-browser">
+              <div class="browser-bar">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-url">kessiacz.github.io/ifpb-backend</div>
+              </div>
+              <div class="portfolio-mockup backend-mockup">
+                <div class="terminal-lines">
+                  <div class="t-line"><span class="t-green">●</span> <span class="t-muted">GET</span> <span class="t-white">/api/alunos</span> <span class="t-teal">200</span></div>
+                  <div class="t-line"><span class="t-green">●</span> <span class="t-amber">POST</span> <span class="t-white">/api/auth</span> <span class="t-teal">201</span></div>
+                  <div class="t-line"><span class="t-green">●</span> <span class="t-muted">GET</span> <span class="t-white">/api/cursos</span> <span class="t-teal">200</span></div>
+                  <div class="t-line"><span class="t-red">●</span> <span class="t-muted">DELETE</span> <span class="t-white">/api/test</span> <span class="t-red">404</span></div>
+                  <div class="t-line blink-line"><span class="t-purple">></span> <span class="t-white">Server running on :3000</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-glow backend-glow"></div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span>Backend</span>
+              <span>Node.js</span>
+              <span>IFPB</span>
+            </div>
+            <h3>IFPB Backend</h3>
+            <p>Sistema backend acadêmico desenvolvido durante formação técnica. APIs RESTful robustas e documentação impecável para gestão universitária.</p>
+            <a href="https://kessiacz.github.io/ifpb-backend" target="_blank" class="portfolio-link">
+              Visitar projeto
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 4: Reotimiza -->
+        <div class="portfolio-card reveal reveal-delay-3" data-href="https://reotimiza.vercel.app">
+          <div class="portfolio-preview">
+            <div class="portfolio-browser">
+              <div class="browser-bar">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-url">reotimiza.vercel.app</div>
+              </div>
+              <div class="portfolio-mockup reotimiza-mockup">
+                <div class="chart-preview">
+                  <div class="chart-label">📈 Métricas em Tempo Real</div>
+                  <div class="chart-bars">
+                    <div class="chart-bar" style="height:45%"><span>Jan</span></div>
+                    <div class="chart-bar" style="height:65%"><span>Fev</span></div>
+                    <div class="chart-bar" style="height:55%"><span>Mar</span></div>
+                    <div class="chart-bar" style="height:80%"><span>Abr</span></div>
+                    <div class="chart-bar active" style="height:95%"><span>Mai</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-glow reotimiza-glow"></div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span>SaaS</span>
+              <span>Otimização</span>
+              <span>Vercel</span>
+            </div>
+            <h3>Reotimiza</h3>
+            <p>Plataforma de otimização com métricas avançadas e dashboards analíticos. Uma ferramenta que transforma dados em decisões inteligentes.</p>
+            <a href="https://reotimiza.vercel.app" target="_blank" class="portfolio-link">
+              Visitar projeto
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / WHY -->
+  <section id="about">
+    <div class="magic-divider"></div>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <span class="spell-tag">
+            <span class="spell-rune">✦</span>
+            Por que Luminus Dev
+          </span>
+          <h2>Não apenas programadores.<br><em>Artesãos digitais.</em></h2>
+          <p>Como um mago que passa anos aperfeiçoando cada encantamento, dedicamos cada projeto com obsessão pelos detalhes, pela performance e pelo impacto real que geramos.</p>
+          <div class="about-skills">
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>Frontend & Design</span><span>95%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="--w:95%; --c:#f0c040"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>Backend & APIs</span><span>88%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="--w:88%; --c:#7c5cfc"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>Performance & SEO</span><span>92%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="--w:92%; --c:#4ade80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>UX & Responsividade</span><span>97%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="--w:97%; --c:#38bdf8"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="spell-cards">
+            <div class="spell-card reveal reveal-delay-1">
+              <div class="spell-card-icon">⚡</div>
+              <h4>Entrega Ágil</h4>
+              <p>Projetos entregues com agilidade sem sacrificar a qualidade. Cada sprint é um feitiço bem executado.</p>
+            </div>
+            <div class="spell-card reveal reveal-delay-2">
+              <div class="spell-card-icon">🔮</div>
+              <h4>Código Limpo</h4>
+              <p>Escrevemos código como se outra pessoa fosse mantê-lo. Porque geralmente, essa pessoa somos nós.</p>
+            </div>
+            <div class="spell-card reveal reveal-delay-3">
+              <div class="spell-card-icon">✨</div>
+              <h4>Design Único</h4>
+              <p>Nada de templates genéricos. Cada projeto é criado do zero para sua identidade e seus objetivos.</p>
+            </div>
+            <div class="spell-card reveal reveal-delay-4">
+              <div class="spell-card-icon">🏆</div>
+              <h4>Suporte Contínuo</h4>
+              <p>Não desaparecemos após a entrega. Somos seu parceiro mágico em cada fase do projeto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="magic-divider"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="spell-tag">
+          <span class="spell-rune">⭐</span>
+          Ritual de Criação
+        </span>
+        <h2 class="section-title">Como lançamos o feitiço</h2>
+        <p class="section-sub">Todo projeto segue um ritual preciso — da conversa inicial até o deploy final.</p>
+      </div>
+
+      <div class="process-track">
+        <div class="process-line"></div>
+        <div class="process-steps">
+          <div class="process-step reveal">
+            <div class="step-orb">
+              <span>01</span>
+              <div class="step-glow"></div>
+            </div>
+            <div class="step-content">
+              <div class="step-icon">📜</div>
+              <h3>Briefing & Descoberta</h3>
+              <p>Lemos o grimório das suas necessidades. Cada detalhe importa — do objetivo de negócio ao público-alvo.</p>
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-1">
+            <div class="step-orb">
+              <span>02</span>
+              <div class="step-glow"></div>
+            </div>
+            <div class="step-content">
+              <div class="step-icon">🎨</div>
+              <h3>Design & Prototipagem</h3>
+              <p>Visualizamos a magia antes de conjurá-la. Wireframes e protótipos interativos para validar o caminho.</p>
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-2">
+            <div class="step-orb">
+              <span>03</span>
+              <div class="step-glow"></div>
+            </div>
+            <div class="step-content">
+              <div class="step-icon">⚡</div>
+              <h3>Desenvolvimento</h3>
+              <p>Aqui a magia acontece. Código limpo, semântico e performático — cada linha com propósito.</p>
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-3">
+            <div class="step-orb">
+              <span>04</span>
+              <div class="step-glow"></div>
+            </div>
+            <div class="step-content">
+              <div class="step-icon">🔍</div>
+              <h3>Testes & Revisão</h3>
+              <p>Testamos em cada dispositivo, navegador e cenário. A poção só vai ao fogo quando está perfeita.</p>
+            </div>
+          </div>
+          <div class="process-step reveal reveal-delay-4">
+            <div class="step-orb">
+              <span>05</span>
+              <div class="step-glow"></div>
+            </div>
+            <div class="step-content">
+              <div class="step-icon">🚀</div>
+              <h3>Deploy & Entrega</h3>
+              <p>O feitiço é lançado ao mundo. Deploy otimizado, documentação completa e suporte pós-entrega.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="magic-divider"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="spell-tag">
+          <span class="spell-rune">✧</span>
+          Perguntas ao Oráculo
+        </span>
+        <h2 class="section-title">Respostas encantadas</h2>
+        <p class="section-sub">As dúvidas mais comuns, respondidas com clareza e honestidade.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Quanto tempo leva para desenvolver um projeto?</span>
+            <div class="faq-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </button>
+          <div class="faq-a">O prazo varia conforme a complexidade: landing pages simples ficam prontas em 5–7 dias úteis, enquanto sistemas mais complexos podem levar de 2 a 6 semanas. Sempre estabelecemos um cronograma claro no início do projeto.</div>
+        </div>
+        <div class="faq-item reveal reveal-delay-1">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Recebo o código-fonte do projeto?</span>
+            <div class="faq-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </button>
+          <div class="faq-a">Sim! Você recebe o código-fonte completo (HTML, CSS, JS ou a stack utilizada) e total autonomia sobre o projeto. Também ajudamos com hospedagem e domínio se necessário.</div>
+        </div>
+        <div class="faq-item reveal reveal-delay-2">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>O projeto será responsivo para mobile?</span>
+            <div class="faq-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </button>
+          <div class="faq-a">Absolutamente. Trabalhamos com abordagem mobile-first em todos os projetos. Testamos em múltiplos dispositivos e tamanhos de tela para garantir uma experiência impecável em qualquer lugar.</div>
+        </div>
+        <div class="faq-item reveal reveal-delay-3">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Posso solicitar alterações após a entrega?</span>
+            <div class="faq-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </button>
+          <div class="faq-a">Sim. Incluímos rodadas de revisão no processo criativo. Alterações pós-entrega são orçadas à parte com valores justos e transparentes — sem surpresas.</div>
+        </div>
+        <div class="faq-item reveal reveal-delay-4">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Qual stack tecnológica vocês utilizam?</span>
+            <div class="faq-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </button>
+          <div class="faq-a">Trabalhamos com HTML/CSS/JS vanilla para projetos leves e performáticos, React para interfaces dinâmicas, Node.js e Python para backends, além de integrações com serviços como Vercel, GitHub Pages, APIs RESTful e muito mais.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="magic-divider"></div>
+    <div class="container">
+      <div class="contact-wrap reveal">
+        <div class="contact-orbs">
+          <div class="c-orb c-orb-1"></div>
+          <div class="c-orb c-orb-2"></div>
+        </div>
+        <div class="contact-rune">🔮</div>
+        <span class="spell-tag">
+          <span class="spell-rune">⚡</span>
+          Invocar um Projeto
+        </span>
+        <h2>Pronto para lançar<br>o feitiço do seu projeto?</h2>
+        <p>Cada grande produto digital começa com uma conversa. Vamos criar algo extraordinário juntos.</p>
+        <div class="contact-actions">
+          <a href="mailto:contato@luminusdev.com.br" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="15" height="15"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Falar com um Mago
+          </a>
+          <a href="https://wa.me/5583999999999" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <span class="c-rune">⚡</span>
+            contato@luminusdev.com.br
+          </div>
+          <div class="contact-info-item">
+            <span class="c-rune">🔮</span>
+            Paraíba, Brasil
+          </div>
+          <div class="contact-info-item">
+            <span class="c-rune">✦</span>
+            Resposta em até 24h
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <div class="nav-logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+                <path d="M12 2L9 9H2L7.5 13.5L5.5 21L12 16.5L18.5 21L16.5 13.5L22 9H15L12 2Z" fill="url(#logoGrad2)" stroke="none"/>
+                <defs>
+                  <linearGradient id="logoGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#f0c040"/>
+                    <stop offset="100%" style="stop-color:#e07020"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            Luminus<span>Dev</span>
+          </a>
+          <p>Código com alma. Design com magia. Resultados que encantam.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+            <a href="#" class="social-btn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-btn" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/5583999999999" class="social-btn" title="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <div class="footer-links">
+            <a href="#hero">Home</a>
+            <a href="#services">Serviços</a>
+            <a href="#portfolio">Portfólio</a>
+            <a href="#about">Sobre</a>
+            <a href="#process">Processo</a>
+            <a href="#faq">FAQ</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Feitiços</h4>
+          <div class="footer-links">
+            <a href="#services">Landing Pages</a>
+            <a href="#services">Sistemas Web</a>
+            <a href="#services">Energia Solar</a>
+            <a href="#services">APIs</a>
+            <a href="#services">SEO</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Grimório</h4>
+          <div class="footer-links">
+            <a href="https://shadowstories.vercel.app" target="_blank">Shadow Stories</a>
+            <a href="https://kessiacz.github.io/desenvolvimento-fotovoltaico" target="_blank">Fotovoltaico</a>
+            <a href="https://kessiacz.github.io/ifpb-backend" target="_blank">IFPB Backend</a>
+            <a href="https://reotimiza.vercel.app" target="_blank">Reotimiza</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter Mágica</h4>
+          <p style="font-size:13px; color:var(--muted); margin-bottom:14px; line-height:1.6;">Receba dicas e encantamentos digitais direto na sua caixa.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="seu@email.com" />
+            <button type="button" onclick="subscribeNewsletter(this)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Luminus Dev ✦ Todos os direitos encantados.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+    <div class="back-top-glow"></div>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
