@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Luminus Dev — Código que Encanta</title>
+  <title>Luminus Codes — Código que Encanta</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -34,7 +34,7 @@
               </defs>
             </svg>
           </div>
-          Luminus<span>Dev</span>
+          Luminus<span>Codes</span>
         </a>
         <ul class="nav-links">
           <li><a href="#hero">Home</a></li>
@@ -47,7 +47,7 @@
         <div class="nav-cta">
           <a href="#contact" class="btn btn-primary">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            Invocar Projeto
+            Solicitar Projeto
           </a>
         </div>
         <div class="hamburger" onclick="toggleMenu()">
@@ -69,7 +69,7 @@
     <a href="#about" onclick="toggleMenu()">Sobre</a>
     <a href="#process" onclick="toggleMenu()">Processo</a>
     <a href="#faq" onclick="toggleMenu()">FAQ</a>
-    <a href="#contact" class="btn btn-primary" onclick="toggleMenu()">Invocar Projeto</a>
+    <a href="#contact" class="btn btn-primary" onclick="toggleMenu()">Solicitar Projeto</a>
   </div>
 
   <!-- HERO -->
@@ -131,14 +131,14 @@
                 <div class="dot dot-y"></div>
                 <div class="dot dot-g"></div>
               </div>
-              <span class="book-title">luminus_dev.spell</span>
+              <span class="book-title">luminus_codes.spell</span>
               <div class="book-rune">✦</div>
             </div>
             <div class="book-content">
-              <div class="code-line"><span class="c-purple">const</span> <span class="c-gold">magic</span> <span class="c-white">=</span> <span class="c-amber">new</span> <span class="c-teal">LuminusDev</span><span class="c-white">()</span></div>
+              <div class="code-line"><span class="c-purple">const</span> <span class="c-gold">magic</span> <span class="c-white">=</span> <span class="c-amber">new</span> <span class="c-teal">LuminusCodes</span><span class="c-white">()</span></div>
               <div class="code-line"></div>
-              <div class="code-line"><span class="c-gray">// Invocação do projeto</span></div>
-              <div class="code-line"><span class="c-gold">magic</span><span class="c-white">.</span><span class="c-teal">invocar</span><span class="c-white">({</span></div>
+              <div class="code-line"><span class="c-gray">// Solicitação do projeto</span></div>
+              <div class="code-line"><span class="c-gold">magic</span><span class="c-white">.</span><span class="c-teal">solicitar</span><span class="c-white">({</span></div>
               <div class="code-line c-indent"><span class="c-amber">design</span><span class="c-white">:</span> <span class="c-green">'✨ Encantador'</span><span class="c-white">,</span></div>
               <div class="code-line c-indent"><span class="c-amber">código</span><span class="c-white">:</span> <span class="c-green">'⚡ Veloz'</span><span class="c-white">,</span></div>
               <div class="code-line c-indent"><span class="c-amber">resultado</span><span class="c-white">:</span> <span class="c-green">'🔮 Real'</span></div>
@@ -279,13 +279,8 @@
                 <div class="browser-dots"><span></span><span></span><span></span></div>
                 <div class="browser-url">shadowstories.vercel.app</div>
               </div>
-              <div class="portfolio-mockup shadow-mockup">
-                <div class="mockup-hero-dark">
-                  <div class="mockup-eyebrow">✦ Histórias que tocam a alma</div>
-                  <div class="mockup-title">Shadow<br><span>Stories</span></div>
-                  <div class="mockup-desc">Narrativas que vivem entre a luz e a sombra</div>
-                  <div class="mockup-btn">Explorar</div>
-                </div>
+              <div class="portfolio-mockup">
+                <img src="./src/img/shadowstories.png" alt="Shadow Stories" class="mockup-img">
               </div>
             </div>
             <div class="portfolio-glow shadow-glow"></div>
@@ -313,22 +308,13 @@
                 <div class="browser-dots"><span></span><span></span><span></span></div>
                 <div class="browser-url">kessiacz.github.io/fotovoltaico</div>
               </div>
-              <div class="portfolio-mockup solar-mockup">
-                <div class="solar-panels">
-                  <div class="solar-panel"></div>
-                  <div class="solar-panel"></div>
-                  <div class="solar-panel"></div>
-                  <div class="solar-panel"></div>
-                </div>
-                <div class="solar-info">
-                  <div class="solar-label">⚡ Economia Gerada</div>
-                  <div class="solar-value">R$ 1.240<span>/mês</span></div>
-                  <div class="solar-bar"><div class="solar-bar-fill"></div></div>
-                </div>
+              <div class="portfolio-mockup">
+                <img src="./src/img/solar.png" alt="Dimensionamento Fotovoltaico" class="mockup-img">
               </div>
             </div>
             <div class="portfolio-glow solar-glow"></div>
           </div>
+
           <div class="portfolio-info">
             <div class="portfolio-tags">
               <span>Energia Solar</span>
@@ -339,7 +325,11 @@
             <p>Calculadora e simulador de geração de energia solar. Interface que transforma dados técnicos complexos em informações claras e acessíveis.</p>
             <a href="https://kessiacz.github.io/desenvolvimento-fotovoltaico" target="_blank" class="portfolio-link">
               Visitar projeto
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
             </a>
           </div>
         </div>
@@ -352,14 +342,8 @@
                 <div class="browser-dots"><span></span><span></span><span></span></div>
                 <div class="browser-url">kessiacz.github.io/ifpb-backend</div>
               </div>
-              <div class="portfolio-mockup backend-mockup">
-                <div class="terminal-lines">
-                  <div class="t-line"><span class="t-green">●</span> <span class="t-muted">GET</span> <span class="t-white">/api/alunos</span> <span class="t-teal">200</span></div>
-                  <div class="t-line"><span class="t-green">●</span> <span class="t-amber">POST</span> <span class="t-white">/api/auth</span> <span class="t-teal">201</span></div>
-                  <div class="t-line"><span class="t-green">●</span> <span class="t-muted">GET</span> <span class="t-white">/api/cursos</span> <span class="t-teal">200</span></div>
-                  <div class="t-line"><span class="t-red">●</span> <span class="t-muted">DELETE</span> <span class="t-white">/api/test</span> <span class="t-red">404</span></div>
-                  <div class="t-line blink-line"><span class="t-purple">></span> <span class="t-white">Server running on :3000</span></div>
-                </div>
+              <div class="portfolio-mockup">
+                <img src="./src/img/editais.png" alt="Editais-IFPB" class="mockup-img">
               </div>
             </div>
             <div class="portfolio-glow backend-glow"></div>
@@ -387,17 +371,8 @@
                 <div class="browser-dots"><span></span><span></span><span></span></div>
                 <div class="browser-url">reotimiza.vercel.app</div>
               </div>
-              <div class="portfolio-mockup reotimiza-mockup">
-                <div class="chart-preview">
-                  <div class="chart-label">📈 Métricas em Tempo Real</div>
-                  <div class="chart-bars">
-                    <div class="chart-bar" style="height:45%"><span>Jan</span></div>
-                    <div class="chart-bar" style="height:65%"><span>Fev</span></div>
-                    <div class="chart-bar" style="height:55%"><span>Mar</span></div>
-                    <div class="chart-bar" style="height:80%"><span>Abr</span></div>
-                    <div class="chart-bar active" style="height:95%"><span>Mai</span></div>
-                  </div>
-                </div>
+              <div class="portfolio-mockup">
+                <img src="./src/img/reotimiza.png" alt="Reotimiza" class="mockup-img">
               </div>
             </div>
             <div class="portfolio-glow reotimiza-glow"></div>
@@ -429,7 +404,7 @@
         <div class="about-left reveal">
           <span class="spell-tag">
             <span class="spell-rune">✦</span>
-            Por que Luminus Dev
+            Por que Luminus Codes
           </span>
           <h2>Não apenas programadores.<br><em>Artesãos digitais.</em></h2>
           <p>Como um mago que passa anos aperfeiçoando cada encantamento, dedicamos cada projeto com obsessão pelos detalhes, pela performance e pelo impacto real que geramos.</p>
@@ -631,12 +606,12 @@
         <div class="contact-rune">🔮</div>
         <span class="spell-tag">
           <span class="spell-rune">⚡</span>
-          Invocar um Projeto
+          Solicitar um Projeto
         </span>
         <h2>Pronto para lançar<br>o feitiço do seu projeto?</h2>
         <p>Cada grande produto digital começa com uma conversa. Vamos criar algo extraordinário juntos.</p>
         <div class="contact-actions">
-          <a href="mailto:luminusdev@gmail.com" class="btn btn-primary">
+          <a href="mailto:luminuscodes@gmail.com" class="btn btn-primary">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="15" height="15"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             Falar com um Mago
           </a>
@@ -648,7 +623,7 @@
         <div class="contact-info">
           <div class="contact-info-item">
             <span class="c-rune">⚡</span>
-            luminusdev@gmail.com
+            luminuscodes@gmail.com
           </div>
           <div class="contact-info-item">
             <span class="c-rune">🔮</span>
@@ -680,7 +655,7 @@
                 </defs>
               </svg>
             </div>
-            Luminus<span>Dev</span>
+            Luminus<span>Codes</span>
           </a>
           <p>Código com alma. Design com magia. Resultados que encantam.</p>
           <div class="footer-social">
@@ -690,7 +665,7 @@
             <a href="#" class="social-btn" title="LinkedIn">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
             </a>
-            <a href="#" class="social-btn" title="Instagram">
+            <a href="https://instagram.com/luminuscodes" class="social-btn" title="Instagram">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             </a>
             <a href="https://wa.me/558393732449" class="social-btn" title="WhatsApp">
@@ -740,7 +715,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 Luminus Dev ✦ Todos os direitos encantados.</p>
+        <p>© 2026 Luminus Codes ✦ Todos os direitos encantados.</p>
         <div class="footer-bottom-links">
           <a href="#">Política de Privacidade</a>
           <a href="#">Termos de Uso</a>
